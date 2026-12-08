@@ -25,13 +25,11 @@ Related repositories: `latticesigner-sdk` (TypeScript client) and
 - **Tested natively** (Soroban `testutils`): `pq-account` authorization and signer
   management, the shared vectors, and `mldsa-verifier` key registration and
   verification.
-- **Not yet verified:** the Wasm build, the tests that load Wasm
-  (`pq-account/tests/transfer.rs`: token transfer and replay rejection;
-  `mldsa-verifier/tests/oz_account.rs`: OpenZeppelin account) and
-  `examples/deploy-testnet.sh`. They need `stellar-cli` 30, which was not
-  available on the development machine. CI installs it with
-  `stellar/stellar-cli@v30.0.1`; until a CI run passes, treat them as unverified.
-- Nothing has been deployed to a public network.
+- **Tested in CI** with `stellar-cli` 30: the Wasm build and the tests that load
+  it (token transfer and replay rejection, OpenZeppelin account).
+- **Deployed on testnet** by [the demo run](https://github.com/Lattice-Signer/latticesigner-demo/actions/runs/48034233906) on 2026-12-08:
+  [`pq-account`](https://stellar.expert/explorer/testnet/contract/CDS6OFPYXWWGJANQKE23EOX7KBMGJGMNMP7V6PUNT5LXRGUREPXTYX4O).
+- **Not run:** `examples/deploy-testnet.sh`.
 - One signature from any registered signer is enough: no thresholds, hybrid
   Ed25519 + ML-DSA rule or ML-DSA-87.
 
