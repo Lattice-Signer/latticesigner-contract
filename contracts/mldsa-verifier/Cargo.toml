@@ -1,0 +1,21 @@
+[package]
+name = "mldsa-verifier"
+description = "ML-DSA verifier contract for OpenZeppelin Stellar smart accounts, with a content-addressed public key registry."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+lattice-mldsa = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+ml-dsa = { workspace = true }

@@ -1,0 +1,23 @@
+[package]
+name = "pq-account"
+description = "Minimal Soroban smart account whose signers are ML-DSA (FIPS 204) keys, verified through the Protocol 30 host functions."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+lattice-mldsa = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+ml-dsa = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }

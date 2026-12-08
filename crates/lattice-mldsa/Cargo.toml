@@ -1,0 +1,15 @@
+[package]
+name = "lattice-mldsa"
+description = "Types and constants shared by the Lattice Signer Soroban contracts."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
