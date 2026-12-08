@@ -1,0 +1,10 @@
+/target
+/integration/oz-account/target
+/tests/wasm
+*.wasm
+test_snapshots/
+node_modules/
+.stellar/
+.env
+.env.*
+!.env.example
