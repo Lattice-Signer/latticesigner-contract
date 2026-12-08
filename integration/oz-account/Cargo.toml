@@ -1,0 +1,28 @@
+[package]
+name = "oz-account-fixture"
+description = "OpenZeppelin smart account built from stellar-accounts, used only to test mldsa-verifier against it."
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+
+# Its own workspace: stellar-accounts 0.8.0 requires soroban-sdk 28, while the
+# contracts in this repository use soroban-sdk 30.
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = "=28.0.0"
+stellar-accounts = "=0.8.0"
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+panic = "abort"
+codegen-units = 1
+lto = true
