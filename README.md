@@ -29,7 +29,9 @@ Related repositories: `latticesigner-sdk` (TypeScript client) and
   it (token transfer and replay rejection, OpenZeppelin account).
 - **Deployed on testnet** by [the demo run](https://github.com/Lattice-Signer/latticesigner-demo/actions/runs/48034233906) on 2026-12-08:
   [`pq-account`](https://stellar.expert/explorer/testnet/contract/CDS6OFPYXWWGJANQKE23EOX7KBMGJGMNMP7V6PUNT5LXRGUREPXTYX4O).
-- **Not run:** `examples/deploy-testnet.sh`.
+- **`examples/deploy-testnet.sh` run** on 2026-12-08 with a fresh ML-DSA-65 key: deployed
+  [`CB7CUYQA…CRU2`](https://stellar.expert/explorer/testnet/contract/CB7CUYQAHC2EFC6PDHU4WTWTBJ5DR6FMXYFVA3RGZ6PXSIM7KKIYCRU2),
+  and `get_signer --id 0` returned that key with kind 1.
 - One signature from any registered signer is enough: no thresholds, hybrid
   Ed25519 + ML-DSA rule or ML-DSA-87.
 
@@ -138,6 +140,16 @@ so both sides agree byte for byte. The seeds are public: never use them.
 No cryptography is implemented here; verification is done by the Soroban host.
 Signatures cover exactly the 32-byte authorization payload under the context
 `latticesigner:v1`. See [SECURITY.md](SECURITY.md).
+
+## Related projects
+
+- [kalepail/pq-wallet-tour](https://github.com/kalepail/pq-wallet-tour): a browser tour of a
+  single-key ML-DSA-65 wallet contract on testnet.
+- [SoundnessLabs/stellar-pq](https://github.com/SoundnessLabs/stellar-pq): a Falcon-512 smart
+  account and verifier.
+
+Lattice Signer provides an ML-DSA verifier for OpenZeppelin smart accounts, a multi-signer account
+and a typed SDK with shared test vectors.
 
 ## Contributing and license
 
