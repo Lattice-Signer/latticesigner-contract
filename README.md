@@ -1,5 +1,7 @@
 # latticesigner-contract
 
+**Documentation:** <https://joseph-6.gitbook.io/lattice-signer-documentation/>
+
 Soroban contracts that let a Stellar smart account authorize with **ML-DSA**
 (FIPS 204) signatures, using the Protocol 30 host functions.
 
@@ -155,3 +157,13 @@ and a typed SDK with shared test vectors.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and the backlog in
 [docs/wave-issues.md](docs/wave-issues.md). Apache-2.0.
+
+## Maintainers
+
+| GitHub |
+| --- |
+| [ndyugwu](https://github.com/ndyugwu) |
+
+## Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=Lattice-Signer/latticesigner-contract)](https://github.com/Lattice-Signer/latticesigner-contract/graphs/contributors)
